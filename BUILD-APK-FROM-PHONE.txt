@@ -1,0 +1,17 @@
+JARVIS OS APK BUILD (CLOUD, PHONE-FRIENDLY)
+
+This source ZIP includes a GitHub Actions workflow at .github/workflows/android-apk.yml.
+It can build the debug APK in GitHub's cloud runner; no Android Studio is needed on your phone.
+
+Steps:
+1. Create a new GitHub repository and upload the extracted project files (not the ZIP as one file).
+2. Open the repository's Actions tab.
+3. Select "Build JARVIS Android APK" and tap "Run workflow" (or wait for the push build).
+4. Wait for the run to finish successfully.
+5. Open the completed run and download the "jarvis-os-debug-apk" artifact.
+6. Extract the downloaded artifact ZIP; install the .apk on Android. Allow installation from that browser/file manager if Android asks.
+
+Important:
+- This is a debug APK, not a Play Store release.
+- Build success is not yet verified in this offline environment.
+- Firebase services and xKiro credentials still need valid configuration. Never put a private xKiro API key in source code or commit it to GitHub.
